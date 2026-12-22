@@ -1,0 +1,19 @@
+{
+	"required": true,
+	"package": "com.carbon.admin.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"LightmapFullbrightMixin",
+		"EntityGlowMixin",
+		"CameraZoomFreecamMixin",
+		"MouseHandlerZoomFreecamMixin",
+		"KeyboardInputFreecamMixin",
+		"XrayOreFilterMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

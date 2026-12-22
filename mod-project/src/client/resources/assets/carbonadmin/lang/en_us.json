@@ -1,0 +1,13 @@
+{
+  "key.category.carbonadmin.controls": "Carbon Admin & Radar",
+  "key.carbonadmin.open_menu": "Open Admin Menu",
+  "key.carbonadmin.toggle_xray": "Toggle X-Ray",
+  "key.carbonadmin.toggle_fullbright": "Toggle Fullbright",
+  "key.carbonadmin.toggle_hud": "Toggle Live HUD & Radar",
+  "key.carbonadmin.toggle_minimap": "Toggle Minimap",
+  "key.carbonadmin.toggle_freecam": "Toggle Freecam",
+  "key.carbonadmin.zoom": "Zoom (Hold)",
+  "key.carbonadmin.swap_elytra": "Swap Chestplate / Elytra",
+  "key.carbonadmin.toggle_chest_esp": "Toggle 3D Chest X-Ray (ESP)",
+  "key.carbonadmin.toggle_ore_esp": "Toggle 3D Ore X-Ray (ESP)"
+}

@@ -1,0 +1,33 @@
+{
+	"schemaVersion": 1,
+	"id": "carbonadmin",
+	"version": "${version}",
+	"name": "Carbon Admin & Radar Mod v3.0",
+	"description": "Kalıcı JSON Kayıt, Tema Seçici, Sürükle-Bırak HUD, Eşya Mıknatısı, Auto-Tool/Torch/Totem/Replant, 3B Waypoint Işınları, Can Barları, Mini WorldEdit (Undo), Özel Admin Silahları ve 7 Sekmeli Dashboard (Minecraft 26.4).",
+	"authors": [
+		"Carbon AI"
+	],
+	"license": "MIT",
+	"icon": "assets/carbonadmin/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.carbon.admin.CarbonAdminMod"
+		],
+		"client": [
+			"com.carbon.admin.client.CarbonAdminClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "carbonadmin.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

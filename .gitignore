@@ -1,0 +1,27 @@
+# Local portable JDK & Gradle caches (never commit)
+.jdk25/
+.gradle-cache/
+mod-project/.gradle/
+mod-project/build/
+mod-project/out/
+mod-project/run/
+
+# Scratch & local environment probes
+api_signatures.txt
+env_info.json
+bootstrap_env.py
+probe_and_warmup.py
+
+# IDE & OS files
+.idea/
+.vscode/
+*.iml
+*.log
+*.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+
+# Keep prebuilt Mod & Fabric API JARs in dist/
+!dist/
+!dist/*.jar

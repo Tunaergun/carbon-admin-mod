@@ -1,0 +1,13 @@
+{
+  "key.category.carbonadmin.controls": "Carbon Admin & Radar",
+  "key.carbonadmin.open_menu": "Admin Menüsünü Aç",
+  "key.carbonadmin.toggle_xray": "X-Ray Aç / Kapat",
+  "key.carbonadmin.toggle_fullbright": "Fullbright (Tam Aydınlık) Aç / Kapat",
+  "key.carbonadmin.toggle_hud": "Canlı HUD & Radarı Aç / Kapat",
+  "key.carbonadmin.toggle_minimap": "Sağ Üst Minimap Aç / Kapat",
+  "key.carbonadmin.toggle_freecam": "Freecam (Hayalet Kamera) Aç / Kapat",
+  "key.carbonadmin.zoom": "Dürbün Yakınlaştırma (Basılı Tut)",
+  "key.carbonadmin.swap_elytra": "Hızlı Göğüslük ↔ Elytra Takas",
+  "key.carbonadmin.toggle_chest_esp": "3B Sandık X-Ray (ESP) Aç / Kapat",
+  "key.carbonadmin.toggle_ore_esp": "3B Maden X-Ray (Ore ESP) Aç / Kapat"
+}
