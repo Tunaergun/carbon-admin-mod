@@ -7,6 +7,16 @@
 ![License](https://img.shields.io/badge/License-MIT-a855f7?style=flat-square)
 ![AI-Assisted](https://img.shields.io/badge/Development-AI--Assisted%20Engineering-00f5ff?style=flat-square)
 
+## 📥 Tek Tıkla Doğrudan İndir (Hazır `.jar` Dosyaları)
+
+> **Python kurmanıza veya herhangi bir `.py` dosyası çalıştırmanıza gerek yoktur!**  
+> Aşağıdaki iki `.jar` dosyasını indirip doğrudan `%appdata%\.minecraft\mods` klasörüne atmanız yeterlidir *(aynı dosyalar bu reponun ana sayfasında da doğrudan yer alır)*:
+
+[![Carbon Admin Mod İndir](https://img.shields.io/badge/⬇%20Carbon%20Admin%20Mod%20v3.5.1%20(.jar)-180%20KB-00b894?style=for-the-badge)](https://github.com/Tunaergun/carbon-admin-mod/releases/download/v3.5.1/carbon-admin-mod-3.5.1+26.4.jar)
+[![Fabric API İndir](https://img.shields.io/badge/⬇%20Fabric%20API%200.169.4+26.4%20(.jar)-1.8%20MB-0984e3?style=for-the-badge)](https://github.com/Tunaergun/carbon-admin-mod/releases/download/v3.5.1/fabric-api-0.169.4+26.4.jar)
+
+---
+
 **Minecraft Java Edition 26.4 (Fabric)** için geliştirilmiş; **8 sekmeli siber tasarımlı Admin Dashboard (`M`)**, **kaynak paketsiz `Y=-64` tam derinlikli 3B Maden X-Ray (`O`)**, **`[X]` X-Ray & `[O]` 3B ortak canlı maden filtresi**, **3B Sandık & Spawner tel-kafes ESP (`K`)**, **kuzey-hizalı canlı Minimap (`N`)**, **yapı & biyom bulucu**, **komut izni gerektirmeyen doğrudan sunucu motoru**, **WorldEdit araçları** ve **boyutlar arası Waypoint** sistemini tek çatıda toplayan açık kaynaklı bir moddur.
 
 > **Eşlik Eden Kaynak Paketi:** Gerçek blok şeffaflığı sağlayan X-Ray kaynak paketini ayrı repoda bulabilirsiniz:  
@@ -15,16 +25,16 @@
 
 ---
 
-## Hızlı Kurulum (`dist/` ile Tek Adımda)
+## Hızlı Kurulum (Tek Adımda)
 
-Bu repoda hem **Carbon Admin & Radar Mod (`v3.5.1`)** hem de gerekli olan **Fabric API (`0.169.4+26.4`)** hazır olarak [`dist/`](./dist) klasöründe (ve [Releases](https://github.com/Tunaergun/carbon-admin-mod/releases) sayfasında) yer almaktadır.
+Hem **Carbon Admin & Radar Mod (`v3.5.1`)** hem de gerekli olan **Fabric API (`0.169.4+26.4`)** doğrudan bu reponun **ana dizininde** ve [Releases](https://github.com/Tunaergun/carbon-admin-mod/releases/tag/v3.5.1) sayfasında hazır olarak yer almaktadır. *(Geliştirici betikleri `scripts/` klasöründedir; kurulum için gerekli değildir.)*
 
 1. Açık olan Minecraft'ı kapatın.
 2. Klavyeden **`Win + R`** tuşlarına basıp **`%appdata%\.minecraft\mods`** klasörünü açın.
 3. Daha önce kurulu eski bir `carbon-admin-mod-*.jar` varsa silin.
 4. Aşağıdaki **iki JAR dosyasını** `%appdata%\.minecraft\mods` klasörüne kopyalayın:
-   - `dist/carbon-admin-mod-3.5.1+26.4.jar` *(Carbon Admin & Radar Mod)*
-   - `dist/fabric-api-0.169.4+26.4.jar` *(Resmi Fabric API — Apache-2.0)*
+   - `carbon-admin-mod-3.5.1+26.4.jar` *(Carbon Admin & Radar Mod)*
+   - `fabric-api-0.169.4+26.4.jar` *(Resmi Fabric API — Apache-2.0)*
 5. Başlatıcınızdan (TLauncher / Modrinth / Prism / Resmi Launcher) **`Fabric 26.4`** profilini başlatın.
 
 Tüm ayarlarınız, renk temanız, sürükle-bırak HUD/Minimap yerleşiminiz ve dünya bazlı Waypointleriniz otomatik olarak `.minecraft\config\carbonadmin.json` dosyasında saklanır.
@@ -90,9 +100,8 @@ Bu proje, **açık ve şeffaf bir şekilde yapay zeka destekli yazılım mühend
 
 ```text
 carbon-admin-mod/
-├── dist/
-│   ├── carbon-admin-mod-3.5.1+26.4.jar    # Derlenmiş mod (kuruluma hazır)
-│   └── fabric-api-0.169.4+26.4.jar        # Gerekli resmi Fabric API (Apache-2.0)
+├── carbon-admin-mod-3.5.1+26.4.jar        # Derlenmiş mod (kuruluma hazır)
+├── fabric-api-0.169.4+26.4.jar            # Gerekli resmi Fabric API (Apache-2.0)
 ├── mod-project/
 │   ├── build.gradle
 │   ├── gradle.properties                  # MC 26.4, Fabric Loader 0.20.1, Java 25
@@ -125,8 +134,10 @@ carbon-admin-mod/
 │               ├── LightmapFullbrightMixin.java
 │               ├── MouseHandlerZoomFreecamMixin.java
 │               └── XrayOreFilterMixin.java
-├── compile_mod.py                         # Yerel offline derleme ve JAR doğrulama betiği
-├── generate_mod_icon.py & generated_icon.png
+├── scripts/                               # Yalnızca geliştiriciler için yardımcı betikler
+│   ├── compile_mod.py                     # Yerel offline derleme ve JAR doğrulama betiği
+│   ├── generate_mod_icon.py
+│   └── generated_icon.png
 ├── KURULUM_VE_TUSLAR.md                   # Detaylı Türkçe kurulum, tuşlar ve sürüm notları
 ├── LICENSE                                # MIT (Fabric API için Apache-2.0 bildirimi dahil)
 └── README.md
@@ -150,4 +161,4 @@ cd mod-project
 ## Kullanım Notu & Lisans
 
 - **Kullanım Notu:** Bu mod yalnızca **tek oyunculu (Singleplayer)** dünyalarınız veya kullanımına açıkça izin veren kendi sunucularınız için geliştirilmiştir.
-- **Lisans:** Carbon Admin & Radar Mod kaynak kodları **[MIT Lisansı](./LICENSE)** ile açık kaynaklıdır. `dist/fabric-api-0.169.4+26.4.jar` dosyası [FabricMC](https://github.com/FabricMC/fabric) tarafından **Apache License 2.0** altında yayınlanan değiştirilmemiş resmi Fabric API paketidir.
+- **Lisans:** Carbon Admin & Radar Mod kaynak kodları **[MIT Lisansı](./LICENSE)** ile açık kaynaklıdır. `fabric-api-0.169.4+26.4.jar` dosyası [FabricMC](https://github.com/FabricMC/fabric) tarafından **Apache License 2.0** altında yayınlanan değiştirilmemiş resmi Fabric API paketidir.

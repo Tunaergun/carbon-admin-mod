@@ -24,6 +24,6 @@ SOFTWARE.
 
 Third-Party Notice:
 
-- `dist/fabric-api-0.169.4+26.4.jar` is the unmodified official Fabric API
+- `fabric-api-0.169.4+26.4.jar` is the unmodified official Fabric API
   published by FabricMC (https://github.com/FabricMC/fabric), distributed
   under the Apache License, Version 2.0.

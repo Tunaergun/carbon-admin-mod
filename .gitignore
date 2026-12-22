@@ -22,6 +22,5 @@ Thumbs.db
 __pycache__/
 *.pyc
 
-# Keep prebuilt Mod & Fabric API JARs in dist/
-!dist/
-!dist/*.jar
+# Keep prebuilt Mod & Fabric API JARs in repository root
+!/*.jar

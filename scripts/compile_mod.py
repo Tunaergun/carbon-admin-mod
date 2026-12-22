@@ -10,11 +10,12 @@ import subprocess
 import zipfile
 from pathlib import Path
 
-PROJECT_DIR = Path(__file__).resolve().parent
+SCRIPT_DIR = Path(__file__).resolve().parent
+PROJECT_DIR = SCRIPT_DIR.parent
 MOD_DIR = PROJECT_DIR / "mod-project"
 JDK_HOME = PROJECT_DIR / ".jdk25"
 GRADLE_HOME = PROJECT_DIR / ".gradle-cache"
-DIST_DIR = PROJECT_DIR / "dist"
+DIST_DIR = PROJECT_DIR
 
 
 def clean_template_leftovers() -> None:
@@ -34,7 +35,7 @@ def clean_template_leftovers() -> None:
 
     icon_dest = MOD_DIR / "src" / "main" / "resources" / "assets" / "carbonadmin" / "icon.png"
     icon_dest.parent.mkdir(parents=True, exist_ok=True)
-    shutil.copy2(PROJECT_DIR / "generated_icon.png", icon_dest)
+    shutil.copy2(SCRIPT_DIR / "generated_icon.png", icon_dest)
 
 
 def run_gradle_build() -> Path:

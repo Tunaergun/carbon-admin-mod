@@ -10,7 +10,7 @@
 
 1. Açık olan Minecraft'ı kapatın.
 2. `%appdata%\.minecraft\mods` klasöründeki eski `carbon-admin-mod-*.jar` dosyasını silin.
-3. Bu repodaki `dist/carbon-admin-mod-3.5.1+26.4.jar` ve `dist/fabric-api-0.169.4+26.4.jar` dosyalarını `%appdata%\.minecraft\mods` klasörüne kopyalayın.
+3. Bu repodaki ana dizinde (veya [Releases](https://github.com/Tunaergun/carbon-admin-mod/releases/tag/v3.5.1) sayfasında) yer alan **`carbon-admin-mod-3.5.1+26.4.jar`** ve **`fabric-api-0.169.4+26.4.jar`** dosyalarını `%appdata%\.minecraft\mods` klasörüne kopyalayın. *(Python kurmanıza gerek yoktur.)*
 4. **TLauncher** üzerinden **`Fabric 26.4`** ile oyunu başlatın.
 
 Ayarlarınız, temanız, panel konumlarınız ve dünya bazlı sınırsız waypointleriniz otomatik olarak `.minecraft\config\carbonadmin.json` dosyasına kaydedilir.
